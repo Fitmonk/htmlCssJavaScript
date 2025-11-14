@@ -5,7 +5,7 @@ alert('Welcome to Dylan’s Introduction Page!');
 document.write('<h1>Dylan Gilbert</h1>');
 
 // Write three updated paragraphs about yourself
-document.write('<p>I’m currently a high school student at MCCC, studying software engineering. I’m exploring how tech and fitness can intersect in my future career.</p>');
+document.write('<p>I’m currently a high school student at MCCC, studying software engineering.  .</p>');
 document.write('<p>My favorite hobbies include lifting weights, cooking, skiing, and golfing. I love staying active and experimenting with new ways to challenge myself physically and mentally.</p>');
 document.write('<p>I’m always looking for something new to do to keep me going. Getting a hobby helps pass the time and helps me learn new skills.</p>');
 
